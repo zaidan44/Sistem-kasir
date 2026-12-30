@@ -1,8 +1,8 @@
 <?php
-// Panggil File Koneksi Database
+
 require_once 'koneksi.php';
 
-// Ambil daftar barang dari database
+
 $query_barang = mysqli_query($koneksi, "SELECT * FROM barang");
 ?>
 <!DOCTYPE html>
@@ -292,7 +292,7 @@ $query_barang = mysqli_query($koneksi, "SELECT * FROM barang");
     <form method="POST" action="cetak_struk.php" target="_blank" id="formKasir" onsubmit="handleFormSubmit()">
         <input type="hidden" name="cart_data" id="cartDataInput">
 
-        <!-- DATA TRANSAKSI & PELANGGAN -->
+
         <div class="card">
             <div class="card-title">📋 Data Transaksi & Pelanggan</div>
             <div class="form-grid">
@@ -315,10 +315,10 @@ $query_barang = mysqli_query($koneksi, "SELECT * FROM barang");
             </div>
         </div>
 
-        <!-- POS GRID -->
+        
         <div class="pos-grid" style="margin-top: 24px;">
             
-            <!-- KATALOG -->
+
             <div class="card">
                 <div class="card-title">🧋 Pilihan Menu N Beverages</div>
                 <div class="product-grid">
@@ -349,7 +349,7 @@ $query_barang = mysqli_query($koneksi, "SELECT * FROM barang");
                 </div>
             </div>
 
-            <!-- KERANJANG BELANJA -->
+
             <div class="card" style="height: fit-content;">
                 <div class="card-title">🛒 Keranjang Belanja</div>
                 
@@ -363,7 +363,7 @@ $query_barang = mysqli_query($koneksi, "SELECT * FROM barang");
                         <span style="color: #0284c7; font-weight: 800; font-size: 18px;" id="totalDisplay">Rp 0</span>
                     </div>
 
-                    <!-- INPUT UANG PELANGGAN & KEMBALIAN -->
+                    
                     <div class="cart-row">
                         <label for="bayar_input">Uang Pelanggan:</label>
                         <input type="number" id="bayar_input" name="bayar_input" placeholder="0" min="0" oninput="calculateChange()">
